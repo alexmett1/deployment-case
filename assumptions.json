@@ -1,0 +1,34 @@
+{
+  "hourly_cost_usd": {
+    "value": null,
+    "note": "Assumption supplied by Alex: loaded hourly cost of a support agent doing triage."
+  },
+  "triage_minutes_per_ticket": {
+    "value": null,
+    "note": "Assumption supplied by Alex: minutes to read, categorize and route one ticket by hand."
+  },
+  "review_minutes_per_flagged_ticket": {
+    "value": null,
+    "note": "Assumption supplied by Alex: minutes for a person to check one ticket the model sent to review."
+  },
+  "maintenance_hours_per_month": {
+    "value": null,
+    "note": "Assumption supplied by Alex: monthly hours to monitor the classifier, re-check samples and adjust the prompt. Used for the break-even volume."
+  },
+  "price_per_million_input_tokens_usd": {
+    "value": null,
+    "note": "From the model provider's published price list on the date of the run. Record the date in price_checked_on."
+  },
+  "price_per_million_output_tokens_usd": {
+    "value": null,
+    "note": "As above, for output tokens."
+  },
+  "price_checked_on": {
+    "value": null,
+    "note": "Date the two prices above were read from the provider's pricing page."
+  },
+  "target_auto_route_accuracy": {
+    "value": 0.95,
+    "note": "Proposed target, not a measurement: tickets routed without review must have both category and urgency right at least this often on the test set."
+  }
+}
